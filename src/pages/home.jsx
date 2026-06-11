@@ -45,15 +45,18 @@ function Home() {
 
             <div className="mt-5 d-flex gap-3">
 
-              <button className="btn custom-btn1">
-                Explore Events
-              </button>
+  <button className="btn custom-btn1">
+    Explore Events
+  </button>
 
-              <button className="btn custom-btn2">
-                Book Now
-              </button>
+  <button
+    className="btn custom-btn3"
+    onClick={() => alert("Event Booked Successfully 🎉")}
+  >
+    Book Now
+  </button>
 
-            </div>
+</div>
 
           </div>
 
@@ -150,6 +153,20 @@ function Home() {
             font-weight:700;
             transition:0.4s;
           }
+            .custom-btn3{
+  background:white;
+  color:black;
+  border:none;
+  padding:14px 35px;
+  border-radius:50px;
+  font-weight:700;
+  transition:0.4s;
+}
+
+.custom-btn3:hover{
+  transform:translateY(-5px);
+  background:#f8fafc;
+}ellame perfect but login pag
 
           .custom-btn1:hover{
             transform:translateY(-5px);

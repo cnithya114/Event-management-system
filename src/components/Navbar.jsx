@@ -5,80 +5,99 @@ function Navbar() {
   const location = useLocation();
 
   return (
+
     <nav
-      className="navbar navbar-expand-lg px-4 py-3 position-fixed top-0 w-100"
       style={{
-        zIndex: "1000",
-        background: "rgba(0,0,0,0.2)",
+        width: "100%",
+        padding: "20px 50px",
+        position: "fixed",
+        top: 0,
+        left: 0,
+        zIndex: 1000,
+        background: "rgba(255,255,255,0.15)",
+        backdropFilter: "blur(10px)",
+        display: "flex",
+        justifyContent: "space-between",
+        alignItems: "center",
       }}
     >
 
-      <div className="container">
+      <h3
+        style={{
+          color: "white",
+          margin: 0,
+          fontWeight: "bold",
+        }}
+      >
+        Event Management
+      </h3>
 
-        {/* Logo */}
+      <div
+        style={{
+          display: "flex",
+          gap: "15px",
+        }}
+      >
+
         <Link
-          className="navbar-brand text-white fw-bold fs-2"
           to="/"
+          style={{
+            textDecoration: "none",
+            padding: "10px 20px",
+            borderRadius: "25px",
+            color: "white",
+            fontWeight: "bold",
+            background:
+              location.pathname === "/"
+                ? "#ffffff"
+                : "transparent",
+            color:
+              location.pathname === "/"
+                ? "#000"
+                : "#fff",
+          }}
         >
-          EMS
+          Home
         </Link>
 
-        {/* Menu */}
-        <div className="d-flex gap-3">
-
-          {/* Home */}
-          <Link
-            to="/"
-            className={`btn rounded-pill px-4 fw-semibold ${
-              location.pathname === "/"
-                ? "btn-light text-dark"
-                : "btn-outline-light text-white"
-            }`}
-          >
-            Home
-          </Link>
-
-          {/* Events */}
-          <Link
-            to="/events"
-            className={`btn rounded-pill px-4 fw-semibold ${
+        <Link
+          to="/events"
+          style={{
+            textDecoration: "none",
+            padding: "10px 20px",
+            borderRadius: "25px",
+            fontWeight: "bold",
+            background:
               location.pathname === "/events"
-                ? "btn-light text-dark"
-                : "btn-outline-light text-white"
-            }`}
-          >
-            Events
-          </Link>
+                ? "#ffffff"
+                : "transparent",
+            color:
+              location.pathname === "/events"
+                ? "#000"
+                : "#fff",
+          }}
+        >
+          Events
+        </Link>
 
-          {/* Login Button */}
-          {location.pathname !== "/events" && (
-            <Link
-              to="/login"
-              className={`btn rounded-pill px-4 fw-semibold ${
-                location.pathname === "/login"
-                  ? "btn-light text-dark"
-                  : "btn-outline-light text-white"
-              }`}
-            >
-              Login
-            </Link>
-          )}
-
-          {/* Logout Button */}
-          {location.pathname === "/events" && (
-            <Link
-              to="/logout"
-              className="btn btn-danger rounded-pill px-4 fw-semibold"
-            >
-              Logout
-            </Link>
-          )}
-
-        </div>
+        <Link
+          to="/logout"
+          style={{
+            textDecoration: "none",
+            padding: "10px 20px",
+            borderRadius: "25px",
+            fontWeight: "bold",
+            background: "#ff4d6d",
+            color: "white",
+          }}
+        >
+          Logout
+        </Link>
 
       </div>
 
     </nav>
+
   );
 }
 

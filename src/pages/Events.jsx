@@ -129,9 +129,12 @@ function Events() {
                   Celebrate luxurious and memorable wedding events beautifully.
                 </p>
 
-                <button className="btn custom-btn">
-                  View Details
-                </button>
+                <button
+  className="btn custom-btn"
+  onClick={() => bookEvent("Wedding Event")}
+>
+  Book Now
+</button>
 
               </div>
 
@@ -215,10 +218,12 @@ function Events() {
                   Make birthdays joyful and colorful with premium party setups.
                 </p>
 
-                <button className="btn custom-btn">
-                  View Details
-                </button>
-
+                <button
+  className="btn custom-btn"
+  onClick={() => bookEvent("Birthday Party")}
+>
+  Book Now
+</button>
               </div>
 
             </div>
@@ -301,10 +306,12 @@ function Events() {
                   Enjoy electrifying music and unforgettable DJ night experiences.
                 </p>
 
-                <button className="btn custom-btn">
-                  View Details
-                </button>
-
+                <button
+  className="btn custom-btn"
+  onClick={() => bookEvent("DJ Night Party")}
+>
+  Book Now
+</button>
               </div>
 
             </div>
